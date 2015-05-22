@@ -300,7 +300,7 @@ Search for the term 'SunSystems' on the side 'connectors' menu of the studio des
 === Query Types
 Most components support a Query method that takes as input an SSC payload that includes a filter.
 For information on the SSC filter structure check out the Online documentation accessible from your SSC installation
-SSC Technical Reference > Payload Reference Guide > Query Input Payloads
+SSC Technical Reference -> Payload Reference Guide -> Query Input Payloads
 		
 === Increasing Performance
 When running an outbound Execute operation (especially a Journal Import) care should be taken when processing large batches.
@@ -314,7 +314,7 @@ This authentication token sharing improves performance as each "Execute" operati
 With the SunSystems environment settings are available for scaling resources.  
 
 * In the SunSystems environment run the "Property Editor" (PPE).
-* Navigate to sunsystems > sasi
+* Navigate to sunsystems -> sasi
 * Change any properties, most importantly the 'num_concurrent_transactions'.
 
 ---
