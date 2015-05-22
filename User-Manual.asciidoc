@@ -450,15 +450,15 @@ Suppliers.xsl:
 ---
 === F.A.Q.
 
-. When should I use the checkForError option?
+. *When should I use the checkForError option?*
 Unless there is some connection or login error, the SSC service does not thrown an exception.  Instead it encodes the error information within the response.  If this property is set to 'true' it will instruct the Devkit connector to analyse the SSC response and if it detects an error in the response it will throw an exception with the SSC error message.  Should the error message be a posting failure the exception message will include an HTML table representing the posting errors.  Any entries which failed due to journal posting in other lines would not be included in the error message.  The original SSC posting response is also included in the exception object.
 IMP: The checkForError should always be set to false during Hard Journal Posting includes multiple journal types: Different journal types get validated separately in postings.  Therefore the connector may return an exception but the SSC posting would have been partially completed.  In such cases it is suggested to first validate the posting with the 'checkForError' set to true and only if the posting is completely validated.
  
-. When should I use the errorsAsHtmlTable option?
+. *When should I use the errorsAsHtmlTable option?*
 This option should only be selected when the checkForError option is also enabled.  When enabled and an Execute outbound operation throws a data validation exception, this option will transform the entries in the list of validation errors in the SSC payload into an HTML table to facilitate rendering on your application.
 If this false, than validation errors will be returned as an XML message.  
 
-. Some Journal Postings have failed whilst other succeeded.  
+. *Some Journal Postings have failed whilst other succeeded.*
 In a Journal Import operation, different Journal Types are posted separately.  For example when posting invoices, different journal types could probably used for invoices and credit notes.
 If there is a validation error in a single invoice in the batch, then all invoices would fail but credit notes would still succeed as they have a different journal type.
 To enforce a complete batch fail/succeed policy, then either split the journal posting into two separate batches, or first run the posting using the method 'ValidateOnly' and only if the response marks all as validated should you run the 'Import' method.   
