@@ -33,7 +33,7 @@ Synchronize data and automate business processes between Infor SunSystems and th
 .. Increasing Performance
 
 . Example Use Case
-..  Anypointâ„¢ Studio  Visual Editor | XML Editor
+..  Anypoint&trade; Studio  Visual Editor | XML Editor
 .. Example Code
 . Demo
 . F.A.Q.
