@@ -27,7 +27,7 @@
 - Known Issues
 - Support Resources
 
-Release Notes for version 1.0.0 of the Infor SunSystems connector. These Release Notes accompany the User Manual (https://github.com/axonintegration/SunSystems-Anypoint-Connector/wiki/User-Manual).
+Release Notes for version 1.0.0 of the Infor SunSystems connector. These Release Notes accompany the  https://github.com/axonintegration/SunSystems-Anypoint-Connector/wiki/User-Manual[User Manual].
  
 === Compatibility
 The SunSystems SSC connector is compatible with:
@@ -99,6 +99,5 @@ Not applicable as this is the first public release
 
 === Support Resources
 
-- Learn how to Install and Configure Anypoint Connectors in Anypoint Studio.
-- Access MuleSoft's MuleForge forum to pose questions and get help from Mule's broad community of users.
+- http://axonintegration.github.io/SunSystems-Anypoint-Connector/apidocs/mule/sun-systems-ssc-config.html[Learn] how to Install and Configure Anypoint Connectors in Anypoint Studio. - Access MuleSoft's MuleForge forum to pose questions and get help from Mule's broad community of users.
 - To access MuleSoft's expert support team, subscribe to Mule ESB Enterprise and log in to MuleSoft's Customer Portal.
