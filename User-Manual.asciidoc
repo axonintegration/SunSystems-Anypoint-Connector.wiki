@@ -7,7 +7,7 @@
 ---
 
 = SunSystems SSC Connector
-Connects to Infor SunSystems through the integration layer provided called SunSystems Connect (SSC).
+Synchronize data and automate business processes between Infor SunSystems and third party operational solutions including HR, CRM, Supply Chain and Document Management Solutions.
 
 ---
 
@@ -36,16 +36,16 @@ Connects to Infor SunSystems through the integration layer provided called SunSy
 ..  Anypointâ„¢ Studio  Visual Editor | XML Editor
 .. Example Code
 . Demo
-. F.A.Q
+. F.A.Q.
 . See Also
 
 ---
 
 == Introduction 
 
-Infor SunSystems is a financial management, purchasing, inventory and sales management solution. 
-The SunSystems SSC Anypoint Connector connectors to Infor SunSystems through the integration layer provided called SunSystems Connect (SSC).  
-This connector provides a wrapper around the SSC functionality to enable the utilization of SSC within the Mule environment.  
+Leverage the Infor SunSystems experience by connecting to third party applications and services with the SunSystems Connector from MuleSoft. The SunSytems Connector enables businesses to connect directly with SunSystems Connect (SSC), permitting users access to SunSystems functionality with seamless SunSystems integration. Using this connector, businesses can create scenarios whereby, for example, Supply Chain transactions can reflect automatic posting entries in the Accounting Ledger, Suppliers or Client reference data can be automatically synchronized in SunSystems and links in SunSystems can point directly to documents in a Document Management System. 
+
+MuleSoft's SunSystems integration solutions, powered by the Anypoint&trade; Platform, allow organizations to do more throughout the enterprise, by leveraging the strong Financial Management features of SunSystems and at the same time benefit from seamless integration with other operational systems.
 
 === Prerequisites
 
@@ -74,9 +74,9 @@ This connector is compiled using JDK 7.
 
 === Installing
 
-The connector distribution is obtainable by contacting Computime Ltd (http://www.computime.com.mt/) 
+The connector distribution is obtainable by contacting http://www.computime.com.mt/[Computime Ltd]
 Once you are provided with the connector UpdateSite.zip package.  In the Studio navigate to 
-Help > Install New Software > Add > Navigate to the zip file on your local repository and install.
+Help -> Install New Software -> Add -> Navigate to the zip file on your local repository and install.
 
 === Configuring
 
@@ -448,7 +448,7 @@ Suppliers.xsl:
 ----
 
 ---
-=== F.A.Q
+=== F.A.Q.
 
 . When should I use the checkForError option?
 Unless there is some connection or login error, the SSC service does not thrown an exception.  Instead it encodes the error information within the response.  If this property is set to 'true' it will instruct the Devkit connector to analyse the SSC response and if it detects an error in the response it will throw an exception with the SSC error message.  Should the error message be a posting failure the exception message will include an HTML table representing the posting errors.  Any entries which failed due to journal posting in other lines would not be included in the error message.  The original SSC posting response is also included in the exception object.
