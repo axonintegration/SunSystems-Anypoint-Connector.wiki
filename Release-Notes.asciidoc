@@ -16,7 +16,7 @@
 //- <Supported_Mule_Version> Indicates which versions of the Mule runtime are supported, i.e.: 3.5.1 and higher, 3.4.3 and Higher, 3.6.0, etc
 //
 //
-== SunSystems Connector Release Notes
+== SunSystems SSC Connector Release Notes
 === 14-05-2015
 
 === Contents
@@ -27,10 +27,10 @@
 - Known Issues
 - Support Resources
 
-Release Notes for version 1.0.0 of the Infor SunSystems connector. These Release Notes accompany the  <Connector_Guide_URL> guide.
+Release Notes for version 1.0.0 of the Infor SunSystems connector. These Release Notes accompany the User Manual (https://github.com/axonintegration/SunSystems-Anypoint-Connector/wiki/User-Manual).
  
 === Compatibility
-The Infor SunSystems connector is compatible with:
+The SunSystems SSC connector is compatible with:
 
 |===
 |Application/Service|Version
